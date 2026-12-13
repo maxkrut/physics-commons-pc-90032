@@ -1,0 +1,7 @@
+# PC-90032 · Research log · 13 December 2026
+
+- Read [#689](https://github.com/OpenRSI-Foundation/physics-commons/issues/689) and [Koike–Laheurte](https://arxiv.org/pdf/2609.35355), especially the adjoint formulation and the role of infinite-time observation. An earlier finite Cauchy-matrix estimate only covered a growing low-frequency subspace. It is not used as a substitute for the full observability argument.
+- Derived the common contour formulas for the trace tail and the state from the finite-mode residues. Wrote the dimensionless bounds for the whole contour, a fixed-viscosity density argument and a separate projection proof of sharpness.
+- Compared Airy normalizations against [DLMF 9.5.4](https://dlmf.nist.gov/9.5.E4), [9.2.3](https://dlmf.nist.gov/9.2.E3) and [9.2.4](https://dlmf.nist.gov/9.2.E4). Also checked [4.36.1](https://dlmf.nist.gov/4.36.E1) and [5.5.3](https://dlmf.nist.gov/5.5.E3).
+- The first numerical version failed the truncation-sensitivity test with 60 and 72 poles. Increased the two independent cutoffs to 96 and 112, retained the same threshold and reran all 24 comparisons. The maximum difference from contour quadrature was about 2.85e-12. For the limiting value at zero, refined a midpoint test to Simpson quadrature.
+- The [event record](trace/events.jsonl) is a redacted selection of sources, calls and results. It is not a full agent session export. No independent referee assessment is claimed.
